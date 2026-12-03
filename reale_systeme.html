@@ -51,7 +51,7 @@
         <a href="kinetik.html" class="sub">⚡ Reaktionskinetik</a>
         
         <h3>3. Elektrochemie</h3>
-        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potenziale</a>
+        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potentiale</a>
         
         <h3>4. Irreversible Vorgänge</h3>
         <a href="irreversibel.html" class="sub">⏳ Nichtgleichgewichts-Prozesse</a>
@@ -140,36 +140,61 @@
 		U<sub>2</sub> - U<sub>1</sub> = p<sub>1</sub>V<sub>1</sub> - p<sub>2</sub>V<sub>2</sub>; bei realen Gasen &Delta;U<>0<br>
 		H<sub>2</sub> = H<sub>1</sub>; isenthalp<br><br>
 		T<sub>inv</sub> = 2a / (Rb)<br><br>
-				
+
+
 <details>
-  <summary>Joule-Thomson-Koeffizient - Diagramm</summary>
-  
+  <!-- list-style: none blendet das Standard-Dreieck des Browsers aus -->
+  <summary style="color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      /* Zusätzlicher Schutz für Apple/Safari-Browser, die ein eigenes Prefix nutzen */
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ Joule-Thomson-Koeffizient - Diagramm
+  </summary>
   <!-- 1. Das Diagramm -->
-  <div style="text-align: center; margin-bottom: 15px;">
+  <div style="text-align: center; margin-top: 15px; margin-bottom: 15px;">
     <img src="./diagramme/diagramm11.jpeg"
-         alt="H-p-Diagramm"
+         alt="F-V-Diagramm"
          style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
   </div>
-  
   <!-- 2. Die Unterschrift direkt darunter -->
   <iframe src="./diagramme/diagramm11_u.html"
-          style="width: 90%; height: 700px; border: none; background: transparent;"></iframe>
-</details>
+          style="width: 90%; height: 500px; border: none; background: transparent;"></iframe>
+</details>	
 
 <br>
 
 <details>
-  <summary>p-T-Diagramm</summary>
-  <img src="./diagramme/diagramm12.png"
-       alt="Diagramm"
-       style="max-width: 100%; height: auto;">
+  <!-- Einklappbarer blauer Titel ohne Browser-Dreieck -->
+  <summary style="margin: 15px 0 0 0; font-size: 0.95em; color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ p-T-Diagramm
+  </summary>
+  
+  <!-- Das Diagramm wird direkt beim Ausklappen zentriert angezeigt -->
+  <div style="text-align: center; margin-top: 15px; margin-bottom: 15px;">
+    <img src="./diagramme/diagramm12.png"
+         alt=""
+         style="max-width: 100%; height: auto; display: block; margin: 0 auto; border: 1px solid #cbd5e1; border-radius: 4px;">
+  </div>
 </details>
-<br>
 
 <details>
-  <summary>Inversionstemperatur</summary>
-  <iframe src="./diagramme/inversionstemperatur.html"
-          style="width: 90%; height: 200px; border: none;"></iframe>
+  <!-- Einklappbarer blauer Titel ohne Browser-Dreieck -->
+  <summary style="margin: 15px 0 0 0; font-size: 0.95em; color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ Inversionstemperatur
+  </summary>
+  
+  <!-- Der Erklärungstext wird direkt beim Ausklappen über das Iframe geladen -->
+  <div style="margin-top: 15px; padding-left: 10px;">
+    <iframe src="diagramme/inversionstemperatur.html"
+            style="width: 95%; height: 500px; border: none; background: transparent;"></iframe>
+  </div>
 </details>
 
 <br>		
