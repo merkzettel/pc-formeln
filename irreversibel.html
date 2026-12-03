@@ -35,7 +35,7 @@
         <h3>2. Kinetik</h3>
         <a href="kinetik.html" class="sub">⚡ Reaktionskinetik</a>
         <h3>3. Elektrochemie</h3>
-        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potenziale</a>
+        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potentiale</a>
         <h3>4. Irreversible Vorgänge</h3>
         <a href="irreversibel.html" class="sub active">⏳ Nichtgleichgewichts-Prozesse</a>
     </nav>
@@ -258,10 +258,19 @@ Obwohl die Netto-Wärmeenergie im System ausgeglichen ist, hast du über den Tem
 
 <br><br>
 <details>
-  <summary><strong>Irreversible Expansionen</strong></summary>
-  <!-- 2. Die Unterschrift direkt darunter -->
-  <iframe src="./diagramme/diagramm20.html"
-          style="width: 100%; height: 450px; border: none; background: transparent;"></iframe>
+  <!-- Einklappbarer blauer Titel ohne Browser-Dreieck -->
+  <summary style="margin: 15px 0 0 0; font-size: 0.95em; color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ Irreversible Expansionen
+  </summary>
+  
+  <!-- Der Erklärungstext wird direkt beim Ausklappen über das Iframe geladen -->
+  <div style="margin-top: 15px; padding-left: 10px;">
+    <iframe src="./diagramme/diagramm20.html"
+            style="width: 95%; height: 500px; border: none; background: transparent;"></iframe>
+  </div>
 </details>
 
 
