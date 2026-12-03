@@ -54,6 +54,8 @@
     <a href="#7.7" style="font-size: 22px;">Die Elektrolyse</a><br>
     <a href="#7.8" style="font-size: 22px;">Wirkungsgrad &eta; galvanisches Element</a><br>
     <a href="#7.9" style="font-size: 22px;">Debye-Hückel-Gleichung</a><br>
+    <a href="#7.10" style="font-size: 22px;">Das Lambert-Beer’sche Gesetz</a><br>
+
 
 
 
@@ -493,6 +495,33 @@
         </tbody>
     </table>
 	
+</div>
+
+
+
+<h2 id="7.10">Das Lambert-Beer’sche Gesetz</h2>
+
+<div class="potential-box">
+    <h3></h3>
+    <div class="formel-display" style="text-align: left; padding-left: 20px; line-height: 1.3em;">    
+    <!-- Formel-Display: Einheitliche Schriftart, fett und eingerückt -->
+    <div style="padding-left: 20px; font-weight: bold; margin-bottom: 15px; color: #1e293b; line-height: 1.6em;">
+        A = lg(I<sub>0</sub> / I) : Extinktion (Absorbanz)<br>
+        A = &epsilon; &middot; c &middot; d : Lambert-Beer’sches Gesetz
+    </div>
+     <strong>(Der molare Extinktionskoeffizient &epsilon;:</strong> Er ist eine spezifische Stoffkonstante und hängt von der Wellenlänge des verwendeten Lichts ab. Er beschreibt, wie stark ein bestimmtes Ion Licht absorbiert.)<br><br>
+  lg (I<sub>0</sub>/I<sub>d</sub>) = &epsilon; c d<br> 
+     I<sub>d</sub> = I<sub>0</sub> &sdot; e<sup>(-2,30258 &sdot; &epsilon; &sdot; c &sdot; d)</sup><br>
+  Näherung: &epsilon; c d < 1 &rArr; e<sup>(-2,30258 &sdot; &epsilon; &sdot; c &sdot; d)</sup> &approx; 1<br>
+   e<sup>(-2,30258 &sdot; &epsilon; &sdot; c &sdot; d)</sup>  &approx; 1 - 2,303 &epsilon; c d<br>
+  (e<sup>-x</sup> = 1 - x) - Taylorreihen-Entwicklung für kleine Exponenten<br>
+  I<sub>d</sub> = I<sub>0</sub> - I<sub>0</sub> &sdot; 2,303 &epsilon; c d<br>
+  I<sub>d</sub>/I<sub>0</sub> = 1- 2,303 &epsilon; c d<br>
+  <strong>c = [ 1 - ( I<sub>d</sub>/I<sub>0</sub> ) ] / (2,303 &epsilon; d)</strong><br>
+  (I<sub>d</sub>/I<sub>0</sub> = 10<sup>-A</sup>)<br>
+<br>
+        <strong>Vorteile dieser spezifischen Näherungsformel:</strong><br>
+     Das Ersetzen von logarithmischen oder exponentiellen Kurven durch lineare Näherungen in Grenzbereichen, um Rauschen zu minimieren, Rechenleistung zu sparen und die mathematische Weiterverarbeitung in gekoppelten Systemen zu ermöglichen.
 </div>
 
 
