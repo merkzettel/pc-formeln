@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Selektivität und Steuerung von Elektrodenprozessen</title>
+</head>
+<body style="font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 1.15em; color: #2c3e50; line-height: 1.5; padding: 20px; background-color: #f0f9ff;">
+
+<strong>Prinzip der konkurrierenden Elektrodenreaktionen:</strong> Liegen an einer Elektrode mehrere redoxaktive Spezies gleichzeitig vor, bestimmt die Thermodynamik die Reihenfolge der Reaktionen.
+ In der Praxis wird diese rein thermodynamische Reihenfolge oft durch die Kinetik verschoben: Die <strong>Überspannung &eta;</strong> wirkt wie eine Aktivierungsbarriere (besonders stark bei Gasen wie O<sub>2</sub> oder H<sub>2</sub>), wodurch sich das effektiv benötigte Potential verschiebt und eigentlich bevorteilte Prozesse gehemmt werden können.
+<br><br>
+ <strong>Das Prinzip der sukzessiven (nacheinander ablaufenden) Elektrolyse:</strong><br><br>
+ 
+        <strong>• Die erste Schwelle:</strong> Sobald die angelegte Spannung die effektive Zersetzungsspannung (U<sub>z,eff</sub>) des am leichtesten zu oxidierenden/reduzierenden Paares erreicht, setzt schlagartig ein Stromfluss ein. Diese thermodynamisch günstigste Reaktion läuft nun exklusiv ab.<br>
+        <strong>• Das Verarmungsphänomen:</strong> Erhöht man die Spannung weiter, steigt zunächst nur die Stromstärke dieser ersten Reaktion. Erst wenn die Konzentration dieser ersten Ionensorte direkt an der Elektrodenoberfläche gegen Null geht (Stofftransportlimitierung), bricht der Stromfluss für dieses System ein.<br>
+        <strong>• Das Zuschalten der nächsten Stufe:</strong> Wenn die äußere Spannung nun die höhere Zersetzungsspannung des nächsten, energetisch ungünstigeren Systems erreicht, springt die nächste chemische Reaktion an.<br><br>
+    
+    <strong>Fazit für die Praxis:</strong> Durch eine langsame und präzise Steuerung der Spannung (Potenziostat) lassen sich Ionen in einer Mischlösung sauber trennen. Man kann beispielsweise erst gezielt Silber, dann Kupfer und erst ganz zum Schluss Blei abscheiden, ohne dass die Reaktionen unkontrolliert durcheinanderlaufen.
+<br><br>
+<strong>Der Schlüssel: Das Startpotential im stromlosen Zustand</strong><br>
+(**stromloses Gleichgewichtspotential (E<sub>eq</sub>)**). Von diesem Ausgangspunkt aus zwingt die äußere Spannung das System zur Reaktion:<br><br>
+
+        <strong>• An der Kathode (Reduktion = Verschiebung nach unten):</strong> Die Elektrode startet im thermodynamischen Gleichgewicht der edelsten Ionen (z. B. Ag/Ag<sup>+</sup> +0,80 V). Wird die Spannung entsprechend erhöht, wandert das Elektrodenpotential von dort aus nach unten (wird negativer). Man durchwandert also zwangsläufig zuerst die edleren Systeme mit hohen Startpotentialen (Ag<sup>+</sup> zu Ag  bei +0,80 V), bevor man weit darunter die unedleren Systeme zwingen kann (Cu<sup>++</sup> zu Cu bei +0,34 V). (Bei den vorher besprochenen +0,80V würde Cu zu Cu<sup>++</sup> reagieren, was aber an einer Kathode(=Reduktion) nicht möglich ist. Nur in direktem Kontakt Ag<sup>+</sup> + Cu - Was dann keine erzwungene Elektrolyse ist.)<br>
+        <strong>• An der Anode (Oxidation = Verschiebung nach oben):</strong> Hier ist es genau umgekehrt. Die Elektrode wird von ihrem Startpunkt aus nach oben (positiver) polarisiert. Das System durchwandert beim „Hochfahren“ somit zuerst die niedrigen Potentiale (z. B. Cu zu Cu<sup>++</sup> bei +0,34 V). Höher liegende Potentiale (wie Silber) werden dann elektrisch noch gar nicht erreicht.<br><br>
+    
+   <strong>Merksatz für die Praxis:</strong> Nicht die Differenz der Potentiale entscheidet, welches System zuerst reagiert, sondern die **Richtung der Potentialverschiebung** ausgehend vom jeweiligen Gleichgewichts-Startpunkt.
+
+<br><br>
+<strong>Zusammenhang zwischen Klemmenspannung und Potentialverschiebung:</strong><br>
+Der Ausgangspunkt für jede Dynamik ist der stromlose Zustand (I = 0), bei dem die Klemmenspannung der thermodynamischen Gleichgewichtsspannung (U<sub>Klemm</sub> = U<sub>z</sub>) entspricht. Die Richtung, in die wir die Klemmenspannung von diesem Punkt aus verändern, bestimmt das chemische Schicksal an den Elektroden:<br><br>
+
+<strong>➔ Erhöhen der Klemmenspannung (U<sub>Klemm</sub> &gt; U<sub>z</sub>): Der erzwungene Prozess (Elektrolyse / Laden)</strong><br>
+Heben wir die äußere Klemmenspannung über den thermodynamischen Gleichgewichtswert an (durch Anschließen einer externen Spannungsquelle, z. B. von 1,5 V auf 1,7 V bei einer Mignon-Zelle), läuft die Reaktion ab jetzt <strong>rückwärts</strong> im Elektrolyse-/Ladebetrieb. Die Spannungsversorgung erzwingt den Stromfluss gegen die chemische Triebkraft. Das Erhöhen der Klemmenspannung blockiert  die Elektrodenreaktionen der galvanischen Zelle: Die einstige Anode wird nun zur <strong>Kathode</strong> gezwungen, das Potential sinkt weiter nach unten und es wird reduziert (z. B. Abscheidung von Zink). Die einstige Kathode wird zur <strong>Anode</strong>, das Potential wandert nach oben und es wird oxidiert.<br><br>
+
+<strong>➔ Verringern der Klemmenspannung (U<sub>Klemm</sub> &lt; U<sub>z</sub>): Der freiwillige Prozess unter Last (Entladen)</strong><br>
+Lassen wir die Klemmenspannung unter den Gleichgewichtswert absinken (entweder durch Zuschalten eines Verbrauchers oder durch aktives Absenken einer äußeren Spannungsquelle, z. B. von 1,5 V auf 1,3 V bei einer Mignon-Zelle), läuft die Reaktion weiterhin <strong>vorwärts</strong> im galvanischen Betrieb. Die Batterie liefert freiwillig Strom. Das Absenken der Klemmenspannung polt die Elektroden nicht um, sondern vergrößert lediglich die Polarisation(=verstärkte Abscheidung der Reaktanden) und treibt den Entladestrom weiter an.  Das Potential der <strong>Anode</strong> steigt, das der <strong>Kathode</strong> sinkt.<br><br>
+
+<strong>➔ Negative Klemmenspannung (U<sub>Klemm</sub> &lt; 0): Die erzwungene Umpolung (Zellinversion)</strong><br>
+Dieser extreme Zustand tritt in der Praxis auf, wenn mehrere Batterien in Reihe geschaltet sind und eine Zelle bereits komplett leer ist. Die verbleibenden vollen Batterien treiben den Strom mit Gewalt weiter durch die leere Zelle hindurch. Physikalisch bedeutet das: Die Elektrodenpotentiale nähern sich nicht nur an, sondern <strong>sie kreuzen sich sozusagen</strong>. Die chemischen Reaktionsrichtungen kehren sich um. Wenn die ursprünglichen Reaktanden vollständig verbraucht sind oder die umgekehrte Reaktionsrichtung zu energetisch aufwendig, <strong> so springen nun andere Reaktionssysteme an, die energetisch als Nächstes erreichbar und damit am günstigsten sind</strong>: In wässrigen Zellen setzt unweigerlich die Elektrolyse des Lösungsmittels Wasser ein. Am erzwungenen Minuspol entsteht durch Wasserreduktion gasförmiger Wasserstoff (H<sub>2</sub>). Der extreme Innendruck sprengt das Sicherheitsventil, und die Batterie gast und läuft aus.
+
+
+
+</body>
+</html>
