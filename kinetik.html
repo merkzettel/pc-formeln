@@ -114,7 +114,7 @@
         <a href="kinetik.html" class="sub active">⚡ Reaktionskinetik</a>
         
         <h3>3. Elektrochemie</h3>
-        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potenziale</a>
+        <a href="elektrochemie.html" class="sub">🔋 Elektrolyse & Potentiale</a>
         
         <h3>4. Irreversible Vorgänge</h3>
         <a href="irreversibel.html" class="sub">⏳ Nichtgleichgewichts-Prozesse</a>
@@ -159,20 +159,26 @@
            <div class="math-display">
                 Q<sub>10</sub> = (k<sub>T + 10</sub> / k<sub>T</sub>) &asymp; 2 bis 4
             </div>            
-<br>            
+<br>      
 <details>
-  <summary>Maxwell-Boltzmann-Energieverteilung </summary>
-  
+  <!-- list-style: none blendet das Standard-Dreieck des Browsers aus -->
+  <summary style="color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      /* Zusätzlicher Schutz für Apple/Safari-Browser, die ein eigenes Prefix nutzen */
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ Maxwell-Boltzmann-Energieverteilung
+  </summary>
   <!-- 1. Das Diagramm -->
-  <div style="text-align: center; margin-bottom: 15px;">
+  <div style="text-align: center; margin-top: 15px; margin-bottom: 15px;">
     <img src="./diagramme/diagramm15.png"
-         alt="Diagramm"
+         alt=""
          style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-  </div>  
+  </div>
   <!-- 2. Die Unterschrift direkt darunter -->
   <iframe src="./diagramme/diagramm15_u.html"
-          style="width: 90%; height: 450px; border: none; background: transparent;"></iframe>
-</details>
+          style="width: 90%; height: 500px; border: none; background: transparent;"></iframe>
+</details>	
                 
             </div>
             <p><strong></strong></p>
@@ -234,14 +240,19 @@
     </div>    
 
 <details>
-  <summary><strong>Konzentrations-Zeit-Verlauf</strong></summary>
+  <!-- Einklappbarer blauer Titel ohne Browser-Dreieck -->
+  <summary style="margin: 15px 0 0 0; font-size: 0.95em; color: #0284c7; font-weight: bold; cursor: pointer; outline: none; list-style: none;">
+    <style>
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    ➔ <strong>Konzentrations-Zeit-Verlauf</strong>
+  </summary>
   
-  <!-- Klickbare Vorschau -->
-  <a href="#zoom-diagramm21" style="text-decoration: none; display: block;">
-    <div class="iframe-vorschau" title="Zum Vergrößern anklicken">
-      <iframe src="./diagramme/diagramm21.html"></iframe>
-    </div>
-  </a>
+  <!-- Der Erklärungstext wird direkt beim Ausklappen über das Iframe geladen -->
+  <div style="margin-top: 15px; padding-left: 10px;">
+    <iframe src="./diagramme/diagramm21.html"
+            style="width: 95%; height: 500px; border: none; background: transparent;"></iframe>
+  </div>
 </details>
 
 <!-- Vergrößerte Vollbild-Ansicht -->
