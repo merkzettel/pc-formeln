@@ -610,8 +610,8 @@ Diese beiden Gleichungen repräsentieren die <strong>Phasengleichgewichtsbedingu
     <strong>Schritt 1: Definition der Terme K<sub>A</sub> und K<sub>B</sub></strong><br>
     Wir entlogarithmieren beide Basisgleichungen durch Anwendung der Exponentialfunktion (e<sup>x</sup>):<br>
     <div style="padding-left: 20px; margin-top: 5px; margin-bottom: 10px;">
-      <sup>fl</sup>x<sub>A</sub> / <sup>g</sup>x<sub>A</sub> = exp [ (&Delta;<sup>0</sup>H<sub>v,A</sub> / R) &sdot; ((T<sub>v,A</sub> – T) / (T<sub>v,A</sub> &sdot; T)) ] &equiv; <strong>K<sub>A</sub>(T)</strong> &nbsp;&rarr;&nbsp; <sup>g</sup>x<sub>A</sub> = <sup>fl</sup>x<sub>A</sub> / K<sub>A</sub><br>
-      <sup>fl</sup>x<sub>B</sub> / <sup>g</sup>x<sub>B</sub> = exp [ (&Delta;<sub>V</sub>H<sup>0</sup><sub>B</sub> / R) &sdot; ((T<sub>v,B</sub> – T) / (T<sub>v,B</sub> &sdot; T)) ] &equiv; <strong>K<sub>B</sub>(T)</strong> &nbsp;&rarr;&nbsp; <sup>g</sup>x<sub>B</sub> = <sup>fl</sup>x<sub>B</sub> / K<sub>B</sub>
+      <sup>fl</sup>x<sub>A</sub> / <sup>g</sup>x<sub>A</sub> = exp [ (&Delta;<sub>v</sub>H<sup>0</sup><sub>A</sub> / R) &sdot; ((T<sub>v,A</sub> – T) / (T<sub>v,A</sub> &sdot; T)) ] &equiv; <strong>K<sub>A</sub>(T)</strong> &nbsp;&rarr;&nbsp; <sup>g</sup>x<sub>A</sub> = <sup>fl</sup>x<sub>A</sub> / K<sub>A</sub><br>
+      <sup>fl</sup>x<sub>B</sub> / <sup>g</sup>x<sub>B</sub> = exp [ (&Delta;<sub>v</sub>H<sup>0</sup><sub>B</sub> / R) &sdot; ((T<sub>v,B</sub> – T) / (T<sub>v,B</sub> &sdot; T)) ] &equiv; <strong>K<sub>B</sub>(T)</strong> &nbsp;&rarr;&nbsp; <sup>g</sup>x<sub>B</sub> = <sup>fl</sup>x<sub>B</sub> / K<sub>B</sub>
     </div>
 
     <!-- Schritt 2 -->
@@ -652,54 +652,84 @@ Diese beiden Gleichungen repräsentieren die <strong>Phasengleichgewichtsbedingu
 <h2 id="4.9">Oberflächenspannung &sigma; und Gibbs-Adsorptionsisotherme</h2>
 <div class="potential-box" style="border-left: 4px solid #007bc0; padding: 15px; background-color: #f8f9fa;">
   <div class="explanation-text" style="padding-left: 20px; font-size: 0.95em; line-height: 1.5; margin-bottom: 15px;">
-  <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
-  <strong>dW = &sigma; &sdot; dA</strong><br>
-  &sigma; = dW / dA = ( &part;G / &part;A )<sub>T,p,n</sub><br>
-  [&sigma;] = J/m<sup>2</sup> = Nm/m<sup>2</sup> = N/m &#10233; <strong>&sigma; = F/l</strong><br>
-  hat die Öberfläche 2 Seiten, dann gilt <strong>&sigma; = F/(2&sdot;l)</strong><br><br>
-  <strong>Bügelmethode</strong>: &sigma; = F/(2&sdot;l)<br>
-  F wird gemessen.<br><br>
-  <strong>Tropfenmethode</strong>:  &sigma; = faktor &sdot; m<sub>Tropfen</sub><br>
-  mit m<sub>Tropfen</sub> = V &sdot; &rho; / z<br>
-  wobei faktor mit einer Flüsssigkeit mit bekannten Werten´ bestimmt wird:
-  &sigma;´ = faktor &sdot; V´ &sdot; &rho;´ / z´<br>
-  </div>
-  <strong>
-  V: Volumen [ml]<br>
-  &rho; : Dichte [g/ml]<br>
-  z: Anzahl der Tropfen
-  </strong>
-  <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
-  <br><strong>Blasendruckmethode</strong>:<br>
-  (Überwindung der Oberflächenspannung + Druck der Wassersäule)<br>
-  &Delta;p = p<sub>&sigma;</sub> + &rho;&sdot;g&sdot;h = 2&sdot;&sigma;/r + &rho;&sdot;g&sdot;h<br>
-  &Delta;p wird gemessen.
-  </div>
-  <strong>
-  r: innerer Halbmesser der Kapillare<br>
-  &rho; : Dichte [g/ml]<br>
-  </strong>
-  <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
-  <br><strong>Steighöhe h in Kapillaren</strong>:<br>
-  Kraft der Oberflächenspannung = Kraft der Flüssigkeitssäule<br>
-  2 &sdot; &pi; &sdot; r &sdot; &sigma; = &pi; &sdot; r<sup>2</sup> &sdot; &sigma; &sdot; g &sdot; h<br>
-  bei Verwendung von 2 Kapillaren wird die Höhendifferenz gemessen:<br>
-  &sigma; = &rho; &sdot; g &sdot; r<sub>1</sub> &sdot; r<sub>2</sub> &sdot; (h<sub>1</sub> - h<sub>2</sub>) / [2&sdot;(r<sub>2</sub> - r<sub>1</sub>)]<br>
-</div>
-  <strong>
-  r: innerer Halbmesser der Kapillare<br>
-  </strong>
-  <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
-  <br>
-  <strong>Ringabreißmethode</strong>:<br>
-  &sigma; = F / (2&sdot;l) = F / (4&sdot;&pi;&sdot;r)<br>
-</div>
-  <strong>
-  r: Radius des Ringes<br>
-  </strong>
-  <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
     
-</div></div>
+    <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
+      <strong>dW = &sigma; &sdot; dA</strong><br>
+      &sigma; = dW / dA = ( &part;G / &part;A )<sub>T,p,n</sub><br>
+      [&sigma;] = J/m<sup>2</sup> = Nm/m<sup>2</sup> = N/m ⟹ <strong>&sigma; = F/l</strong><br>
+      hat die Oberfläche 2 Seiten, dann gilt <strong>&sigma; = F/(2&sdot;l)</strong><br><br>
+      
+      <strong>Bügelmethode</strong>: &sigma; = F/(2&sdot;l)<br>
+      F wird gemessen.<br><br>
+      
+      <strong>Tropfenmethode</strong>:  &sigma; = faktor &sdot; m<sub>Tropfen</sub><br>
+      mit m<sub>Tropfen</sub> = V &sdot; &rho; / z<br>
+      wobei faktor mit einer Flüssigkeit mit bekannten Werten bestimmt wird:<br>
+      &sigma;´ = faktor &sdot; V´ &sdot; &rho;´ / z´<br>
+    </div>
+    
+    <strong style="padding-left: 20px; display: block; margin-top: 5px;">
+      V: Volumen [ml]<br>
+      &rho; : Dichte [g/ml]<br>
+      z: Anzahl der Tropfen
+    </strong>
+    
+    <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
+      <br><strong>Blasendruckmethode</strong>:<br>
+      (Überwindung der Oberflächenspannung + Druck der Wassersäule)<br>
+      &Delta;p = p<sub>&sigma;</sub> + &rho;&sdot;g&sdot;h = 2&sdot;&sigma;/r + &rho;&sdot;g&sdot;h<br>
+      &Delta;p wird gemessen.
+    </div>
+    
+    <strong style="padding-left: 20px; display: block; margin-top: 5px;">
+      r: innerer Halbmesser der Kapillare<br>
+      &rho; : Dichte [g/ml]<br>
+    </strong>
+    
+    <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
+      <br><strong>Steighöhe h in Kapillaren</strong>:<br>
+      Kraft der Oberflächenspannung = Kraft der Flüssigkeitssäule<br>
+      2 &sdot; &pi; &sdot; r &sdot; &sigma; = &pi; &sdot; r<sup>2</sup> &sdot; &rho; &sdot; g &sdot; h<br>
+      bei Verwendung von 2 Kapillaren wird die Höhendifferenz gemessen:<br>
+      &sigma; = &rho; &sdot; g &sdot; r<sub>1</sub> &sdot; r<sub>2</sub> &sdot; (h<sub>1</sub> - h<sub>2</sub>) / [2&sdot;(r<sub>2</sub> - r<sub>1</sub>)]<br>
+    </div>
+    
+    <strong style="padding-left: 20px; display: block; margin-top: 5px;">
+      r: innerer Halbmesser der Kapillare<br>
+    </strong>
+    
+    <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
+      <br><strong>Ringabreißmethode</strong>:<br>
+      &sigma; = F / (2&sdot;l) = F / (4&sdot;&pi;&sdot;r)<br>
+    </div>
+    
+    <strong style="padding-left: 20px; display: block; margin-top: 5px;">
+      r: Radius des Ringes<br>
+    </strong>
+    
+    <!-- NEUER ERWEITERTER TEIL: GIBBS-ADSORPTIONSISOTHERME -->
+    <div class="formel-display" style="text-align: left; padding-left: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.3;">
+      <br><strong>Gibbs-Adsorptionsisotherme</strong>:<br>
+      Verknüpfung von Oberflächenspannung, Konzentration und Oberflächenüberschusskonzentration &Gamma;:<br>
+      <strong>&Gamma; = - (c / (R&sdot;T)) &sdot; (&part;&sigma; / &part;c)<sub>T</sub></strong> &nbsp; (für ideale verdünnte Lösungen)<br>
+      <strong>&Gamma; = - (a / (R&sdot;T)) &sdot; (&part;&sigma; / &part;a)<sub>T</sub></strong> &nbsp; (für reale Lösungen mit Aktivität a)<br>
+      Alternativ über den Logarithmus: <strong>&Gamma; = - (1 / (R&sdot;T)) &sdot; (&part;&sigma; / &part;ln c)<sub>T</sub></strong><br><br>
+      
+      <strong>Grenzfälle (Einfluss von Tensiden/Amphiphilen)</strong>:<br>
+      &part;&sigma; / &part;c &lt; 0 ⟹ <strong>&Gamma; &gt; 0</strong> (Kapillaraktiv / positive Adsorption: Anreicherung an der Oberfläche)<br>
+      &part;&sigma; / &part;c &gt; 0 ⟹ <strong>&Gamma; &lt; 0</strong> (Kapillarinaktiv / negative Adsorption: Verarmung an der Oberfläche, z.B. Salze)<br>
+    </div>
+    
+    <strong style="padding-left: 20px; display: block; margin-top: 5px;">
+      &Gamma; (Gamma): Oberflächenüberschuss [mol/m<sup>2</sup>]<br>
+      c: Konzentration im Inneren der Phase [mol/l oder mol/m<sup>3</sup>]<br>
+      a: Aktivität der Komponente<br>
+      R: universelle Gaskonstante (8,314 J/(mol&sdot;K))<br>
+      T: absolute Temperatur [K]<br>
+    </strong>
+
+  </div>
+</div>
 
 
         <footer>
